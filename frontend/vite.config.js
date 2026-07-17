@@ -6,6 +6,8 @@ export default defineConfig({
   base: '/fieldflow-crm/', // Important for GitHub Pages
   server: {
     port: 3000,
-    open: true
+    open: true,
+    host: true,
+    allowedHosts: true
   }
 })
